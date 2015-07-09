@@ -3,5 +3,5 @@
 cas文档：http://jasig.github.io/cas/4.0.x/index.html 
 cas构建基础：https://github.com/github/cas-overlay 
 构建命令：mvn clean package 
-将生成的war包，放到/var/lig/tomcat7/webapps/下， 重启tomcat。
+将生成的war包，放到/var/lib/tomcat7/webapps/下， 重启tomcat。
 访问http://localhost:8080/cas-openid-client即可。
